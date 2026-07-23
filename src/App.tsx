@@ -11,6 +11,7 @@ import { SettingsPage } from "@/pages/settings"
 import type { PageId } from "@/lib/data"
 
 export function App() {
+  // Keep the app starting on the login flow by default.
   const [page, setPage] = useState<PageId>("login")
 
   const handleNavigate = (next: PageId) => setPage(next)
