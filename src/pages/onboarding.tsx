@@ -40,7 +40,7 @@ const initialState: FormState = {
 }
 
 const step1Fields: { key: keyof FormState; label: string; placeholder: string; prefix?: string }[] = [
-  { key: "fullName", label: "Full Name", placeholder: "e.g. Rahul Sharma" },
+  { key: "fullName", label: "Full Name", placeholder: "e.g. Sample User" },
   { key: "age", label: "Age", placeholder: "e.g. 28" },
   { key: "occupation", label: "Occupation", placeholder: "e.g. Software Engineer" },
   { key: "monthlyIncome", label: "Monthly Income", placeholder: "e.g. 78000", prefix: "₹" },

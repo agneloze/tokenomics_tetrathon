@@ -9,10 +9,10 @@ export type PageId =
   | "settings"
 
 export const userProfile = {
-  name: "Rahul Sharma",
-  greeting: "Good Afternoon, Rahul",
+  name: "Sample User",
+  greeting: "Good Afternoon, Sample User",
   subtext: "Here's your latest financial overview.",
-  avatarInitials: "RS",
+  avatarInitials: "SU",
 }
 
 export const dashboardMetrics = {

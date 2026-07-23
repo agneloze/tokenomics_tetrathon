@@ -50,7 +50,7 @@ export function SettingsPage({ onNavigate }: SettingsProps) {
             </div>
             <div className="space-y-1.5">
               <Label htmlFor="settings-email" className="text-sm">Email</Label>
-              <Input id="settings-email" type="email" defaultValue="rahul.sharma@email.com" />
+              <Input id="settings-email" type="email" defaultValue="sample.user@email.com" />
             </div>
             <div className="space-y-1.5">
               <Label htmlFor="settings-phone" className="text-sm">Phone</Label>

@@ -73,7 +73,7 @@ export function LoginPage({ onNavigate }: LoginProps) {
           <div className="space-y-4">
             <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
-              <Input id="email" type="email" placeholder="you@example.com" defaultValue="rahul.sharma@email.com" />
+              <Input id="email" type="email" placeholder="you@example.com" defaultValue="sample.user@email.com" />
             </div>
 
             <div className="space-y-2">
